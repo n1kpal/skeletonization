@@ -1,0 +1,22 @@
+skeletonization:
+    A Fast Parallel Algorithm for Thinning Digital Patterns (Zhang-Suen)
+    https://dl.acm.org/doi/abs/10.1145/357994.358023
+
+    Parallel Thinning with Two Subiteration Algorithm (Guo-Hall)
+    https://dl.acm.org/doi/abs/10.1145/62065.62074
+
+serch angles:
+    A Combined Corner and Edge Detector (Harris)
+    https://scholar.google.com/scholar?hl=ru&as_sdt=0,5&q=A+Combined+Corner+and+Edge+Detector&btnG=&ntpr=&sgst=1794312521_AUjE6Y59RkvzRxk9YEIkz2HY1uKy7w9o80mI1sDZI3DkJwz1Gw
+
+    A Fast and Accurate Corner Detector Based on Harris Algorithm (Harris for binary)
+    https://ieeexplore.ieee.org/document/5369283
+
+    SUSAN—A New Approach to Low Level Image Processing (SUSAN)
+    https://doi.org/10.1023/A:1007963824710
+
+    Corner detection from chain-code (Chain Code)
+    https://doi.org/10.1016/0031-3203(90)90048-P
+
+    A new corner detection algorithm for chain code representation (Chain Code new)
+    https://www.tandfonline.com/doi/abs/10.1080/00207230500156025
